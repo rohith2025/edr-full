@@ -34,5 +34,5 @@ cd AI-EDR/endpoint-agent
 source venv/bin/activate
 python3 threat_simulator.py
 --------------------------------------------------------
-{Every 5 seconds Collects and sends Mac telemetry}
+{emporarily generates simulated risk data}
 --------------------------------------------------------
