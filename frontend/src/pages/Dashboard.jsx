@@ -55,7 +55,7 @@ function Dashboard() {
           value={stats.totalScans ?? 0}
           description="Telemetry records received"
           icon={Activity}
-          iconColor="text-cyan-400"
+          iconColor="text-cyan-700"
         />
 
         <StatCard
@@ -63,7 +63,7 @@ function Dashboard() {
           value={stats.totalEndpoints ?? 0}
           description="Endpoints reported by backend"
           icon={Monitor}
-          iconColor="text-blue-400"
+          iconColor="text-blue-700"
         />
 
         <StatCard
@@ -71,7 +71,7 @@ function Dashboard() {
           value={stats.totalThreats ?? 0}
           description="Suspicious predictions"
           icon={ShieldAlert}
-          iconColor="text-red-400"
+          iconColor="text-red-700"
         />
 
         <StatCard
@@ -79,7 +79,7 @@ function Dashboard() {
           value={stats.highRiskAlerts ?? 0}
           description="High-risk security alerts"
           icon={AlertTriangle}
-          iconColor="text-amber-400"
+          iconColor="text-amber-700"
         />
       </div>
 

@@ -15,7 +15,7 @@ function Loading({
         className="animate-spin text-cyan-500"
       />
 
-      <span className="text-sm text-slate-400">
+      <span className="text-sm text-slate-600">
         {message}
       </span>
     </div>

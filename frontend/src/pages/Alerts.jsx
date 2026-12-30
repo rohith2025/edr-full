@@ -56,21 +56,21 @@ function Alerts() {
         <div className="relative flex-1">
           <Search
             size={18}
-            className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+            className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-600"
           />
           <input
             type="text"
             value={search}
             onChange={(event) => setSearch(event.target.value)}
             placeholder="Search endpoint or alert description..."
-            className="w-full rounded-lg border border-slate-700 bg-slate-900 py-2.5 pl-10 pr-3 text-sm text-white outline-none focus:border-cyan-500"
+            className="w-full rounded-lg border border-slate-200 bg-white py-2.5 pl-10 pr-3 text-sm text-slate-900 outline-none focus:border-cyan-500"
           />
         </div>
 
         <select
           value={filter}
           onChange={(event) => setFilter(event.target.value)}
-          className="rounded-lg border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm text-white outline-none focus:border-cyan-500"
+          className="rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 outline-none focus:border-cyan-500"
         >
           <option value="ALL">All statuses</option>
           <option value="OPEN">Open</option>
@@ -79,22 +79,22 @@ function Alerts() {
         </select>
       </div>
 
-      <div className="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
-        <div className="border-b border-slate-800 px-5 py-4">
-          <h2 className="font-semibold text-white">Alert Records</h2>
-          <p className="mt-1 text-sm text-slate-400">
+      <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+        <div className="border-b border-slate-200 px-5 py-4">
+          <h2 className="font-semibold text-slate-900">Alert Records</h2>
+          <p className="mt-1 text-sm text-slate-600">
             {filteredAlerts.length} records found
           </p>
         </div>
 
         {filteredAlerts.length === 0 ? (
-          <div className="p-10 text-center text-sm text-slate-400">
+          <div className="p-10 text-center text-sm text-slate-600">
             No alerts found.
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[700px] text-left text-sm">
-              <thead className="bg-slate-800/60 text-slate-400">
+              <thead className="bg-slate-50 text-slate-600">
                 <tr>
                   <th className="px-5 py-3 font-medium">Endpoint</th>
                   <th className="px-5 py-3 font-medium">Prediction</th>
@@ -105,18 +105,18 @@ function Alerts() {
                 </tr>
               </thead>
 
-              <tbody className="divide-y divide-slate-800">
+              <tbody className="divide-y divide-slate-200">
                 {filteredAlerts.map((alert) => (
-                  <tr key={alert._id} className="hover:bg-slate-800/40">
-                    <td className="px-5 py-4 text-white">
+                  <tr key={alert._id} className="hover:bg-slate-100/40">
+                    <td className="px-5 py-4 text-slate-900">
                       {alert.endpointId || "Unknown"}
                     </td>
 
-                    <td className="px-5 py-4 text-slate-300">
+                    <td className="px-5 py-4 text-slate-700">
                       {alert.prediction || "Unknown"}
                     </td>
 
-                    <td className="px-5 py-4 text-slate-300">
+                    <td className="px-5 py-4 text-slate-700">
                       {alert.riskScore ?? "—"}
                     </td>
 
@@ -128,7 +128,7 @@ function Alerts() {
                       <StatusBadge status={alert.status} />
                     </td>
 
-                    <td className="px-5 py-4 text-slate-400">
+                    <td className="px-5 py-4 text-slate-600">
                       {alert.createdAt
                         ? new Date(alert.createdAt).toLocaleString()
                         : "—"}

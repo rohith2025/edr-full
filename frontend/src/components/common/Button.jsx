@@ -15,13 +15,13 @@ function Button({
 
   const variants = {
     primary:
-      "bg-cyan-600 text-white hover:bg-cyan-500",
+      "bg-cyan-700 text-white hover:bg-cyan-800",
     secondary:
-      "border border-slate-700 bg-slate-800 text-slate-200 hover:bg-slate-700",
+      "border border-slate-200 bg-slate-100 text-slate-800 hover:bg-slate-200",
     danger:
-      "bg-red-600 text-white hover:bg-red-500",
+      "bg-red-600 text-white hover:bg-red-700",
     ghost:
-      "text-slate-400 hover:bg-slate-800 hover:text-white",
+      "text-slate-600 hover:bg-slate-100 hover:text-slate-900",
   };
 
   const sizes = {

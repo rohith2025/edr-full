@@ -13,28 +13,28 @@ function Settings() {
         description="View the configuration of your AI-EDR application."
       />
 
-      <div className="rounded-xl border border-slate-800 bg-slate-900">
-        <div className="flex items-center gap-3 border-b border-slate-800 p-5">
-          <SettingsIcon className="text-cyan-400" size={22} />
+      <div className="rounded-xl border border-slate-200 bg-white">
+        <div className="flex items-center gap-3 border-b border-slate-200 p-5">
+          <SettingsIcon className="text-cyan-700" size={22} />
           <div>
-            <h2 className="font-semibold text-white">
+            <h2 className="font-semibold text-slate-900">
               Application Configuration
             </h2>
-            <p className="text-sm text-slate-400">
+            <p className="text-sm text-slate-600">
               Current frontend configuration
             </p>
           </div>
         </div>
 
-        <div className="divide-y divide-slate-800">
+        <div className="divide-y divide-slate-200">
           <div className="flex items-center gap-4 p-5">
-            <Server className="text-slate-400" size={21} />
+            <Server className="text-slate-600" size={21} />
 
             <div className="min-w-0 flex-1">
-              <p className="text-sm font-medium text-white">
+              <p className="text-sm font-medium text-slate-900">
                 Backend API
               </p>
-              <p className="break-all text-sm text-slate-400">
+              <p className="break-all text-sm text-slate-600">
                 {apiUrl}
               </p>
             </div>
@@ -45,13 +45,13 @@ function Settings() {
           </div>
 
           <div className="flex items-center gap-4 p-5">
-            <Database className="text-slate-400" size={21} />
+            <Database className="text-slate-600" size={21} />
 
             <div className="flex-1">
-              <p className="text-sm font-medium text-white">
+              <p className="text-sm font-medium text-slate-900">
                 Database
               </p>
-              <p className="text-sm text-slate-400">
+              <p className="text-sm text-slate-600">
                 MongoDB connection is managed by the backend.
               </p>
             </div>
@@ -59,13 +59,13 @@ function Settings() {
           </div>
 
           <div className="flex items-center gap-4 p-5">
-            <BrainCircuit className="text-slate-400" size={21} />
+            <BrainCircuit className="text-slate-600" size={21} />
 
             <div className="flex-1">
-              <p className="text-sm font-medium text-white">
+              <p className="text-sm font-medium text-slate-900">
                 Machine Learning Engine
               </p>
-              <p className="text-sm text-slate-400">
+              <p className="text-sm text-slate-600">
                 Python API configured through the backend.
               </p>
             </div>
@@ -74,9 +74,9 @@ function Settings() {
         </div>
       </div>
 
-      <div className="rounded-xl border border-slate-800 bg-slate-900 p-5">
-        <h2 className="font-semibold text-white">About AI-EDR</h2>
-        <p className="mt-2 text-sm leading-6 text-slate-400">
+      <div className="rounded-xl border border-slate-200 bg-white p-5">
+        <h2 className="font-semibold text-slate-900">About AI-EDR</h2>
+        <p className="mt-2 text-sm leading-6 text-slate-600">
           AI-Driven Behavioural Endpoint Detection and Response
           Framework. The application collects endpoint telemetry,
           evaluates behavioural activity using a machine learning

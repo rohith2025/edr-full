@@ -3,23 +3,23 @@ function StatCard({
   value,
   description,
   icon: Icon,
-  iconColor = "text-cyan-400",
+  iconColor = "text-cyan-700",
 }) {
   return (
-    <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-5">
+    <div className="rounded-xl border border-slate-200 bg-white/70 p-5">
       <div className="flex items-center justify-between">
-        <p className="text-sm font-medium text-slate-400">
+        <p className="text-sm font-medium text-slate-600">
           {title}
         </p>
 
         {Icon && (
-          <div className="rounded-lg bg-slate-800 p-2">
+          <div className="rounded-lg bg-slate-100 p-2">
             <Icon size={19} className={iconColor} />
           </div>
         )}
       </div>
 
-      <h3 className="mt-4 text-3xl font-semibold tracking-tight text-white">
+      <h3 className="mt-4 text-3xl font-semibold tracking-tight text-slate-900">
         {value ?? "—"}
       </h3>
 

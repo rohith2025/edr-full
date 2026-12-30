@@ -19,9 +19,9 @@ function EndpointStatus({ telemetry = [] }) {
   );
 
   return (
-    <section className="rounded-xl border border-slate-800 bg-slate-900/70">
-      <div className="border-b border-slate-800 px-5 py-4">
-        <h2 className="text-base font-semibold text-white">
+    <section className="rounded-xl border border-slate-200 bg-white/70">
+      <div className="border-b border-slate-200 px-5 py-4">
+        <h2 className="text-base font-semibold text-slate-900">
           Monitored Endpoints
         </h2>
         <p className="mt-1 text-xs text-slate-500">
@@ -34,7 +34,7 @@ function EndpointStatus({ telemetry = [] }) {
           No endpoint telemetry available.
         </div>
       ) : (
-        <div className="divide-y divide-slate-800">
+        <div className="divide-y divide-slate-200">
           {latestByEndpoint.map((item) => {
             const lastSeen = new Date(item.createdAt);
             const isValidDate = !Number.isNaN(lastSeen.getTime());
@@ -49,12 +49,12 @@ function EndpointStatus({ telemetry = [] }) {
                 className="flex items-center justify-between gap-3 px-5 py-4"
               >
                 <div className="flex min-w-0 items-center gap-3">
-                  <div className="rounded-lg bg-slate-800 p-2.5">
-                    <Monitor size={19} className="text-slate-300" />
+                  <div className="rounded-lg bg-slate-100 p-2.5">
+                    <Monitor size={19} className="text-slate-700" />
                   </div>
 
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-medium text-slate-200">
+                    <p className="truncate text-sm font-medium text-slate-800">
                       {item.endpointId}
                     </p>
 

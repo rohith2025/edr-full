@@ -20,17 +20,17 @@ export const getRiskColor = (level) => {
   switch (String(level || "").toUpperCase()) {
     case "HIGH":
     case "SUSPICIOUS":
-      return "text-red-400";
+      return "text-red-700";
 
     case "MEDIUM":
-      return "text-amber-400";
+      return "text-amber-700";
 
     case "LOW":
     case "NORMAL":
       return "text-emerald-400";
 
     default:
-      return "text-slate-400";
+      return "text-slate-600";
   }
 };
 
@@ -38,17 +38,17 @@ export const getRiskBackground = (level) => {
   switch (String(level || "").toUpperCase()) {
     case "HIGH":
     case "SUSPICIOUS":
-      return "bg-red-500/10 border-red-500/20 text-red-400";
+      return "bg-red-500/10 border-red-500/20 text-red-700";
 
     case "MEDIUM":
-      return "bg-amber-500/10 border-amber-500/20 text-amber-400";
+      return "bg-amber-500/10 border-amber-500/20 text-amber-700";
 
     case "LOW":
     case "NORMAL":
       return "bg-emerald-500/10 border-emerald-500/20 text-emerald-400";
 
     default:
-      return "bg-slate-500/10 border-slate-500/20 text-slate-400";
+      return "bg-slate-500/10 border-slate-500/20 text-slate-600";
   }
 };
 

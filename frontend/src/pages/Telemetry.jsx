@@ -30,28 +30,28 @@ function Telemetry() {
 
       {error && <ErrorMessage message={error} />}
 
-      <div className="rounded-xl border border-slate-800 bg-slate-900">
-        <div className="flex items-center justify-between border-b border-slate-800 px-5 py-4">
+      <div className="rounded-xl border border-slate-200 bg-white">
+        <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
           <div>
-            <h2 className="font-semibold text-white">
+            <h2 className="font-semibold text-slate-900">
               Telemetry Records
             </h2>
-            <p className="mt-1 text-sm text-slate-400">
+            <p className="mt-1 text-sm text-slate-600">
               Latest records received from monitored endpoints
             </p>
           </div>
 
-          <Activity className="text-cyan-400" size={22} />
+          <Activity className="text-cyan-700" size={22} />
         </div>
 
         {telemetry.length === 0 ? (
-          <div className="p-10 text-center text-sm text-slate-400">
+          <div className="p-10 text-center text-sm text-slate-600">
             No telemetry records available. Start your endpoint agent.
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[1050px] text-left text-sm">
-              <thead className="bg-slate-800/60 text-slate-400">
+              <thead className="bg-slate-50 text-slate-600">
                 <tr>
                   <th className="px-4 py-3 font-medium">Endpoint</th>
                   <th className="px-4 py-3 font-medium">Processes</th>
@@ -64,33 +64,33 @@ function Telemetry() {
                 </tr>
               </thead>
 
-              <tbody className="divide-y divide-slate-800">
+              <tbody className="divide-y divide-slate-200">
                 {telemetry.map((record) => (
                   <tr
                     key={record._id}
-                    className="hover:bg-slate-800/40"
+                    className="hover:bg-slate-100/40"
                   >
-                    <td className="px-4 py-4 text-white">
+                    <td className="px-4 py-4 text-slate-900">
                       {record.endpointId || "Unknown"}
                     </td>
 
-                    <td className="px-4 py-4 text-slate-300">
+                    <td className="px-4 py-4 text-slate-700">
                       {record.processCount ?? "—"}
                     </td>
 
-                    <td className="px-4 py-4 text-slate-300">
+                    <td className="px-4 py-4 text-slate-700">
                       {record.averageProcessCpu != null
                         ? `${Number(record.averageProcessCpu).toFixed(2)}%`
                         : "—"}
                     </td>
 
-                    <td className="px-4 py-4 text-slate-300">
+                    <td className="px-4 py-4 text-slate-700">
                       {record.averageProcessMemory != null
                         ? `${Number(record.averageProcessMemory).toFixed(2)}%`
                         : "—"}
                     </td>
 
-                    <td className="px-4 py-4 text-slate-300">
+                    <td className="px-4 py-4 text-slate-700">
                       {record.networkConnections ?? "—"}
                     </td>
 
@@ -107,7 +107,7 @@ function Telemetry() {
                       </div>
                     </td>
 
-                    <td className="px-4 py-4 text-slate-400">
+                    <td className="px-4 py-4 text-slate-600">
                       {record.createdAt
                         ? new Date(record.createdAt).toLocaleString()
                         : "—"}

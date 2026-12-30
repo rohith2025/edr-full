@@ -11,10 +11,10 @@ function RecentAlerts({ alerts = [] }) {
     .slice(0, 5);
 
   return (
-    <section className="overflow-hidden rounded-xl border border-slate-800 bg-slate-900/70">
-      <div className="flex items-center justify-between border-b border-slate-800 px-5 py-4">
+    <section className="overflow-hidden rounded-xl border border-slate-200 bg-white/70">
+      <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
         <div>
-          <h2 className="text-base font-semibold text-white">
+          <h2 className="text-base font-semibold text-slate-900">
             Recent Alerts
           </h2>
           <p className="mt-1 text-xs text-slate-500">
@@ -24,7 +24,7 @@ function RecentAlerts({ alerts = [] }) {
 
         <Link
           to="/alerts"
-          className="flex items-center gap-1 text-xs font-medium text-cyan-400 hover:text-cyan-300"
+          className="flex items-center gap-1 text-xs font-medium text-cyan-700 hover:text-cyan-800"
         >
           View all
           <ArrowUpRight size={14} />
@@ -33,7 +33,7 @@ function RecentAlerts({ alerts = [] }) {
 
       {recentAlerts.length === 0 ? (
         <div className="px-5 py-12 text-center">
-          <p className="text-sm text-slate-400">
+          <p className="text-sm text-slate-600">
             No security alerts recorded.
           </p>
           <p className="mt-1 text-xs text-slate-500">
@@ -43,7 +43,7 @@ function RecentAlerts({ alerts = [] }) {
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full min-w-[600px] text-left">
-            <thead className="bg-slate-950/50">
+            <thead className="bg-white/50">
               <tr className="text-xs text-slate-500">
                 <th className="px-5 py-3 font-medium">Endpoint</th>
                 <th className="px-5 py-3 font-medium">Risk</th>
@@ -52,11 +52,11 @@ function RecentAlerts({ alerts = [] }) {
               </tr>
             </thead>
 
-            <tbody className="divide-y divide-slate-800">
+            <tbody className="divide-y divide-slate-200">
               {recentAlerts.map((alert) => (
-                <tr key={alert._id} className="hover:bg-slate-800/40">
+                <tr key={alert._id} className="hover:bg-slate-100/40">
                   <td className="px-5 py-4">
-                    <p className="text-sm font-medium text-slate-200">
+                    <p className="text-sm font-medium text-slate-800">
                       {alert.endpointId || "Unknown endpoint"}
                     </p>
                     <p className="mt-1 max-w-52 truncate text-xs text-slate-500">
@@ -72,7 +72,7 @@ function RecentAlerts({ alerts = [] }) {
                     <StatusBadge status={alert.status || "OPEN"} />
                   </td>
 
-                  <td className="px-5 py-4 text-xs text-slate-400">
+                  <td className="px-5 py-4 text-xs text-slate-600">
                     {alert.createdAt
                       ? new Date(alert.createdAt).toLocaleString()
                       : "—"}

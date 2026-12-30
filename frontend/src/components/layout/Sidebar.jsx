@@ -39,16 +39,16 @@ const navigation = [
 
 function Sidebar() {
   return (
-    <aside className="flex w-full shrink-0 flex-col border-b border-slate-800 bg-slate-950 md:fixed md:inset-y-0 md:left-0 md:w-64 md:border-b-0 md:border-r">
+    <aside className="flex w-full shrink-0 flex-col border-b border-slate-200 bg-white md:fixed md:inset-y-0 md:left-0 md:w-64 md:border-b-0 md:border-r">
 
       {/* Logo */}
-      <div className="flex h-16 items-center gap-3 border-b border-slate-800 px-5">
-        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-500/10">
-          <ShieldCheck size={22} className="text-cyan-400" />
+      <div className="flex h-16 items-center gap-3 border-b border-slate-200 px-5">
+        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-50">
+          <ShieldCheck size={22} className="text-cyan-700" />
         </div>
 
         <div>
-          <h1 className="text-base font-semibold tracking-wide text-white">
+          <h1 className="text-base font-semibold tracking-wide text-slate-900">
             AI-EDR
           </h1>
           <p className="text-[11px] text-slate-500">
@@ -75,8 +75,8 @@ function Sidebar() {
                 className={({ isActive }) =>
                   `flex shrink-0 items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
                     isActive
-                      ? "bg-cyan-500/10 text-cyan-400"
-                      : "text-slate-400 hover:bg-slate-900 hover:text-slate-100"
+                      ? "bg-cyan-50 text-cyan-700"
+                      : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                   }`
                 }
               >
@@ -90,15 +90,15 @@ function Sidebar() {
 
       {/* Endpoint information */}
       <div className="mt-auto hidden p-4 md:block">
-        <div className="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-          <p className="mb-3 text-xs font-medium text-slate-400">
+        <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
+          <p className="mb-3 text-xs font-medium text-slate-600">
             MONITORED ENDPOINT
           </p>
 
           <div className="flex items-center gap-2">
-            <CircleDot size={15} className="text-green-400" />
+            <CircleDot size={15} className="text-green-700" />
 
-            <span className="text-sm font-medium text-slate-200">
+            <span className="text-sm font-medium text-slate-800">
               MAC-001
             </span>
           </div>
@@ -108,7 +108,7 @@ function Sidebar() {
           </p>
         </div>
 
-        <p className="mt-4 text-center text-[11px] text-slate-600">
+        <p className="mt-4 text-center text-[11px] text-slate-500">
           AI-EDR Platform · v1.0
         </p>
       </div>
