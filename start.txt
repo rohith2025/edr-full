@@ -1,0 +1,38 @@
+Terminal 1 – ML Engine (Python FastAPI)
+cd AI-EDR/ml-engine
+source venv/bin/activate
+uvicorn api:app --reload --port 8000
+--------------------------------------------------------
+{Port 8000 ML prediction service}
+--------------------------------------------------------
+
+
+Terminal 2 – Backend (Node.js + MongoDB)
+cd AI-EDR/backend
+npm start
+--------------------------------------------------------
+{Port 5001 Backend API and database connection}
+--------------------------------------------------------
+
+Terminal 3 – Endpoint Agent (Python)
+cd AI-EDR/endpoint-agent
+source venv/bin/activate
+python3 agent.py
+--------------------------------------------------------
+{Every 5 seconds Collects and sends Mac telemetry}
+--------------------------------------------------------
+
+Terminal 4 – Frontend (Reactjs + Vite)
+cd AI-EDR/frontend
+npm run dev
+--------------------------------------------------------
+{Renders the frontend}
+--------------------------------------------------------
+
+Terminal 5 – Simulation (Python)
+cd AI-EDR/endpoint-agent
+source venv/bin/activate
+python3 threat_simulator.py
+--------------------------------------------------------
+{Every 5 seconds Collects and sends Mac telemetry}
+--------------------------------------------------------
